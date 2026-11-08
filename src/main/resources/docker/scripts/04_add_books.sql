@@ -200,6 +200,7 @@ insert into book (author, locations, title, theme_id) values ('Pilar Quintana', 
 insert into book (author, locations, title, theme_id) values ('Piotr Wróblewski', 20988, 'Algorytmy w Pythonie. Techniki programowania dla praktyków', 5);
 insert into book (author, locations, title, theme_id) values ('Mel Robbins', 4703, 'Teoria pozwól im', 13);
 insert into book (author, locations, title, theme_id) values ('Rolf Dobelli', 2900, 'Sztuka jasnego myślenia. 52 błędy poznawcze które lepiej niech popełniają inni', 13);
+insert into book (author, locations, title, theme_id) values ('Christofer Noring, Anjali Jain', 17537, 'Programowanie wspomagane AI. Automatyzacja pracy programisty dzięki ChatGPT i GitHub Copilot', 5);
 
 
 
