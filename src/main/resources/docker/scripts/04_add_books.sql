@@ -202,6 +202,5 @@ insert into book (author, locations, title, theme_id) values ('Mel Robbins', 470
 insert into book (author, locations, title, theme_id) values ('Rolf Dobelli', 2900, 'Sztuka jasnego myślenia. 52 błędy poznawcze które lepiej niech popełniają inni', 13);
 insert into book (author, locations, title, theme_id) values ('Christofer Noring, Anjali Jain', 17537, 'Programowanie wspomagane AI. Automatyzacja pracy programisty dzięki ChatGPT i GitHub Copilot', 5);
 insert into book (author, locations, title, theme_id) values ('Maciej Siembieda', 6384, 'Gołoborze', 7);
-
-
-
+insert into book (author, locations, title, theme_id) values ('Michael Albada', 11433, 'Aplikacje oparte na agentach AI. Projektowanie i wdrażanie systemów wieloagentowych', 5);
+insert into book (author, locations, title, theme_id) values ('Valliappa Lakshmanan, Hannes Hapke', 14085, 'Wzorce projektowe w generatywnej AI. Sprawdzone rozwiązania przy budowie agentów i aplikacji GenAI', 5);
