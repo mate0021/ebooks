@@ -204,3 +204,11 @@ insert into book (author, locations, title, theme_id) values ('Christofer Noring
 insert into book (author, locations, title, theme_id) values ('Maciej Siembieda', 6384, 'Gołoborze', 7);
 insert into book (author, locations, title, theme_id) values ('Michael Albada', 11433, 'Aplikacje oparte na agentach AI. Projektowanie i wdrażanie systemów wieloagentowych', 5);
 insert into book (author, locations, title, theme_id) values ('Valliappa Lakshmanan, Hannes Hapke', 14085, 'Wzorce projektowe w generatywnej AI. Sprawdzone rozwiązania przy budowie agentów i aplikacji GenAI', 5);
+insert into book (author, locations, title, theme_id) values ('Andrzej Ziemiański', 8785, 'Achaja t1', 8);
+insert into book (author, locations, title, theme_id) values ('Andrzej Ziemiański', 8341, 'Achaja t2', 8);
+insert into book (author, locations, title, theme_id) values ('Andrzej Ziemiański', 5172, 'Achaja t3', 8);
+insert into book (author, locations, title, theme_id) values ('Jimmy Burns', 3273, 'Premier League. Historia, teraźniejszość i przyszłość najlepszej ligi na świecie', 4);
+insert into book (author, locations, title, theme_id) values ('Gianluca di Marzio', 4483, 'Grand Hotel Calciomercato. Kulisy piłkarskich transferów', 4);
+insert into book (author, locations, title, theme_id) values ('Leszek Orłowski', 5841, '30 lat Ligi Mistrzów t1', 4);
+insert into book (author, locations, title, theme_id) values ('Leszek Orłowski', 6524, '30 lat Ligi Mistrzów t2', 4);
+insert into book (author, locations, title, theme_id) values ('Justyna Żejmo', 4014, 'Spokojny mózg. Neuronaukowe i psychologiczne narzędzia budowania odporności psychicznej', 13);
