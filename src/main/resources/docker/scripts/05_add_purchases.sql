@@ -186,3 +186,12 @@ insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('
 insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/11/11', 8.91, 204, 1, 2);
 insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/11/30', 49.01, 205, 1, 2);
 insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/11/30', 63.86, 206, 1, 2);
+insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/12/09', 26.61, 207, 1, 9);
+insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/12/09', 26.61, 208, 1, 9);
+insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/12/09', 23.28, 209, 1, 9);
+insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/12/09', 39.99, 210, 1, 9);
+insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/12/09', 38.21, 211, 1, 9);
+insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/12/09', 44.44, 212, 1, 9);
+insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/12/09', 42.66, 213, 1, 9);
+insert into shopping (buy_date, price, key_book, key_reader, key_shop) values ('2026/12/09', 8.91, 214, 1, 2);
+
